@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Foundry>
+<VM>
+<VMId type="string">52 28 66 35 c0 a0 0d 85-75 fc 64 63 fb 18 ec be</VMId>
+<ClientMetaData>
+<clientMetaDataAttributes/>
+<HistoryEventList/></ClientMetaData>
+<vmxPathName type="string">SAN2.vmx</vmxPathName></VM></Foundry>

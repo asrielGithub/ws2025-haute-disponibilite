@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Foundry>
+<VM>
+<VMId type="string">52 cb 30 ed 3d e6 2c b0-b9 92 36 b1 64 5b 03 25</VMId>
+<ClientMetaData>
+<clientMetaDataAttributes/>
+<HistoryEventList/></ClientMetaData>
+<vmxPathName type="string">CLUSVC1.vmx</vmxPathName></VM></Foundry>

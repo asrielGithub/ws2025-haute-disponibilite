@@ -1,0 +1,9 @@
+*.vmdk
+*.vmem
+*.vmsd
+*.vmss
+*.nvram
+*.vhdx
+*.vhd
+*.iso
+*.log
